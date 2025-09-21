@@ -1,0 +1,14 @@
+*{
+    margin-top: 20px;
+}
+.loginpage{
+    text-align: center;
+}
+.loginpage [type=submit]{
+    margin-left: 60px;
+    background-color: rgb(12, 209, 62);
+}
+.loginpage h2{
+    margin-left: 50px;
+    color: red;
+}

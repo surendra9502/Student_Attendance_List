@@ -1,0 +1,7 @@
+.studentlistpage{
+    text-align: center;
+}
+.studentlistpage table {
+    margin: 20px auto;    /* centers the table horizontally */
+    border-collapse: collapse;
+}
